@@ -20,7 +20,7 @@ Location:   Istanbul, Turkey
 </p>
 
 <p align="center">
-  <a href="https://gorkemergune.github.io">
+  <a href="https://gorkemergune.com">
     <img src="https://img.shields.io/badge/◈%20PORTFOLIO-00D9FF?style=for-the-badge&labelColor=080B14&color=00D9FF&logo=googlechrome&logoColor=00D9FF" />
   </a>
   &nbsp;&nbsp;&nbsp;
