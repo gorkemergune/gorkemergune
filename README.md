@@ -16,8 +16,7 @@ Location:   Istanbul, Turkey
 ---
 
 <p align="center"> <a href="https://gorkemergune.com"> <img src="https://img.shields.io/badge/◈%20PORTFOLIO-00D9FF?style=for-the-badge&labelColor=080B14&color=00D9FF&logo=googlechrome&logoColor=00D9FF" /> </a> &nbsp; <a href="https://nexacampus.tech"> <img src="https://img.shields.io/badge/◈%20NEXA-STARTUP-3B82F6?style=for-the-badge&labelColor=080B14&color=3B82F6&logo=rocket&logoColor=white" /> </a> &nbsp; <a href="https://dayframe-sigma.vercel.app/"> <img src="https://img.shields.io/badge/◈%20DAYFRAME-LIVE%20APP-7C5CFF?style=for-the-badge&labelColor=080B14&color=7C5CFF&logo=googlechrome&logoColor=white" /> </a> </p>
-<div align="center"> <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gorkemergune&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&hide=jupyter%20notebook" /> <img width="49%" src="https://github-stats-extended.vercel.app/api?username=gorkemergune&show_icons=true&theme=tokyonight&hide_border=true" /> </div>
-
+<div align="center"> <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gorkemergune&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&hide=jupyter%20notebook" /> <div align="center"> <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gorkemergune&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&hide=jupyter%20notebook" /> <img width="49%" src="https://github-stats-extended.vercel.app/api?username=gorkemergune&show_icons=true&theme=tokyonight&hide_border=true" /> </div>
 
 ---
 
